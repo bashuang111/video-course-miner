@@ -1,0 +1,10 @@
+requests>=2.28.0
+
+# 中文分词：用于关键词提取与停用词过滤
+jieba>=0.42.1
+
+# 扫码登录：生成登录二维码图片（需要 Pillow 才能输出 PNG，故用 [pil] 额外依赖）
+qrcode[pil]>=7.4.2
+
+# 仅在 login.py --browser 模式（浏览器窗口抓 Cookie）下需要
+websocket-client>=1.6.0
